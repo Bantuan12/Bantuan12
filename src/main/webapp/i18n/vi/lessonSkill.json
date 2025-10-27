@@ -1,0 +1,31 @@
+{
+  "langleagueApp": {
+    "lessonSkill": {
+      "home": {
+        "title": "Lesson Skills",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Thêm mới một Lesson Skill",
+        "createOrEditLabel": "Thêm mới hoặc cập nhật Lesson Skill",
+        "notFound": "No Lesson Skills found"
+      },
+      "created": "Một Lesson Skill mới được tạo với định danh {{ param }}",
+      "updated": "Một Lesson Skill cập nhật với định danh {{ param }}",
+      "deleted": "Một Lesson Skill đã xóa với định danh {{ param }}",
+      "delete": {
+        "question": "Bạn có chắc là muốn xóa Lesson Skill {{ id }}?"
+      },
+      "detail": {
+        "title": "Lesson Skill"
+      },
+      "id": "ID",
+      "exerciseType": "Exercise Type",
+      "has": "Has",
+      "listeningExercise": "Listening Exercise",
+      "speakingExercise": "Speaking Exercise",
+      "readingExercise": "Reading Exercise",
+      "writingExercise": "Writing Exercise",
+      "lesson": "Lesson",
+      "skill": "Skill"
+    }
+  }
+}

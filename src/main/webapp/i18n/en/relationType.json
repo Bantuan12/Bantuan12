@@ -1,0 +1,10 @@
+{
+  "langleagueApp": {
+    "RelationType": {
+      "null": "",
+      "SYNONYM": "SYNONYM",
+      "ANTONYM": "ANTONYM",
+      "RELATED": "RELATED"
+    }
+  }
+}

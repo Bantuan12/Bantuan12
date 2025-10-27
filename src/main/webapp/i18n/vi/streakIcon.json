@@ -1,0 +1,27 @@
+{
+  "langleagueApp": {
+    "streakIcon": {
+      "home": {
+        "title": "Streak Icons",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Thêm mới một Streak Icon",
+        "createOrEditLabel": "Thêm mới hoặc cập nhật Streak Icon",
+        "notFound": "No Streak Icons found"
+      },
+      "created": "Một Streak Icon mới được tạo với định danh {{ param }}",
+      "updated": "Một Streak Icon cập nhật với định danh {{ param }}",
+      "deleted": "Một Streak Icon đã xóa với định danh {{ param }}",
+      "delete": {
+        "question": "Bạn có chắc là muốn xóa Streak Icon {{ id }}?"
+      },
+      "detail": {
+        "title": "Streak Icon"
+      },
+      "id": "ID",
+      "level": "Level",
+      "minDays": "Min Days",
+      "iconPath": "Icon Path",
+      "description": "Description"
+    }
+  }
+}

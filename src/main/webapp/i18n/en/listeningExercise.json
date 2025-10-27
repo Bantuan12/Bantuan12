@@ -1,0 +1,32 @@
+{
+  "langleagueApp": {
+    "listeningExercise": {
+      "home": {
+        "title": "Listening Exercises",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Listening Exercise",
+        "createOrEditLabel": "Create or edit a Listening Exercise",
+        "notFound": "No Listening Exercises found"
+      },
+      "created": "A new Listening Exercise is created with identifier {{ param }}",
+      "updated": "A Listening Exercise is updated with identifier {{ param }}",
+      "deleted": "A Listening Exercise is deleted with identifier {{ param }}",
+      "delete": {
+        "question": "Are you sure you want to delete Listening Exercise {{ id }}?"
+      },
+      "detail": {
+        "title": "Listening Exercise"
+      },
+      "id": "ID",
+      "audioPath": "Audio Path",
+      "transcript": "Transcript",
+      "question": "Question",
+      "optionA": "Option A",
+      "optionB": "Option B",
+      "optionC": "Option C",
+      "correctOption": "Correct Option",
+      "chart": "Chart",
+      "lessonSkill": "Lesson Skill"
+    }
+  }
+}

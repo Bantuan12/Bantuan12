@@ -1,0 +1,28 @@
+{
+  "langleagueApp": {
+    "speakingExercise": {
+      "home": {
+        "title": "Speaking Exercises",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Thêm mới một Speaking Exercise",
+        "createOrEditLabel": "Thêm mới hoặc cập nhật Speaking Exercise",
+        "notFound": "No Speaking Exercises found"
+      },
+      "created": "Một Speaking Exercise mới được tạo với định danh {{ param }}",
+      "updated": "Một Speaking Exercise cập nhật với định danh {{ param }}",
+      "deleted": "Một Speaking Exercise đã xóa với định danh {{ param }}",
+      "delete": {
+        "question": "Bạn có chắc là muốn xóa Speaking Exercise {{ id }}?"
+      },
+      "detail": {
+        "title": "Speaking Exercise"
+      },
+      "id": "ID",
+      "prompt": "Prompt",
+      "sampleAudio": "Sample Audio",
+      "targetPhrase": "Target Phrase",
+      "evaluationMethod": "Evaluation Method",
+      "lessonSkill": "Lesson Skill"
+    }
+  }
+}

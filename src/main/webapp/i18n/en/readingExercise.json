@@ -1,0 +1,28 @@
+{
+  "langleagueApp": {
+    "readingExercise": {
+      "home": {
+        "title": "Reading Exercises",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Reading Exercise",
+        "createOrEditLabel": "Create or edit a Reading Exercise",
+        "notFound": "No Reading Exercises found"
+      },
+      "created": "A new Reading Exercise is created with identifier {{ param }}",
+      "updated": "A Reading Exercise is updated with identifier {{ param }}",
+      "deleted": "A Reading Exercise is deleted with identifier {{ param }}",
+      "delete": {
+        "question": "Are you sure you want to delete Reading Exercise {{ id }}?"
+      },
+      "detail": {
+        "title": "Reading Exercise"
+      },
+      "id": "ID",
+      "passage": "Passage",
+      "question": "Question",
+      "options": "Options",
+      "correctAnswer": "Correct Answer",
+      "lessonSkill": "Lesson Skill"
+    }
+  }
+}

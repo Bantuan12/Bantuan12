@@ -1,0 +1,27 @@
+{
+  "langleagueApp": {
+    "userProgress": {
+      "home": {
+        "title": "User Progresses",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Thêm mới một User Progress",
+        "createOrEditLabel": "Thêm mới hoặc cập nhật User Progress",
+        "notFound": "No User Progresses found"
+      },
+      "created": "Một User Progress mới được tạo với định danh {{ param }}",
+      "updated": "Một User Progress cập nhật với định danh {{ param }}",
+      "deleted": "Một User Progress đã xóa với định danh {{ param }}",
+      "delete": {
+        "question": "Bạn có chắc là muốn xóa User Progress {{ id }}?"
+      },
+      "detail": {
+        "title": "User Progress"
+      },
+      "id": "ID",
+      "percent": "Percent",
+      "lastAccessed": "Last Accessed",
+      "appUser": "App User",
+      "lesson": "Lesson"
+    }
+  }
+}

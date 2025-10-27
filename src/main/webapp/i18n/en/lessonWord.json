@@ -1,0 +1,25 @@
+{
+  "langleagueApp": {
+    "lessonWord": {
+      "home": {
+        "title": "Lesson Words",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Lesson Word",
+        "createOrEditLabel": "Create or edit a Lesson Word",
+        "notFound": "No Lesson Words found"
+      },
+      "created": "A new Lesson Word is created with identifier {{ param }}",
+      "updated": "A Lesson Word is updated with identifier {{ param }}",
+      "deleted": "A Lesson Word is deleted with identifier {{ param }}",
+      "delete": {
+        "question": "Are you sure you want to delete Lesson Word {{ id }}?"
+      },
+      "detail": {
+        "title": "Lesson Word"
+      },
+      "id": "ID",
+      "lesson": "Lesson",
+      "word": "Word"
+    }
+  }
+}

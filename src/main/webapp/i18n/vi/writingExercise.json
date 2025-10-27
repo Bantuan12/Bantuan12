@@ -1,0 +1,28 @@
+{
+  "langleagueApp": {
+    "writingExercise": {
+      "home": {
+        "title": "Writing Exercises",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Thêm mới một Writing Exercise",
+        "createOrEditLabel": "Thêm mới hoặc cập nhật Writing Exercise",
+        "notFound": "No Writing Exercises found"
+      },
+      "created": "Một Writing Exercise mới được tạo với định danh {{ param }}",
+      "updated": "Một Writing Exercise cập nhật với định danh {{ param }}",
+      "deleted": "Một Writing Exercise đã xóa với định danh {{ param }}",
+      "delete": {
+        "question": "Bạn có chắc là muốn xóa Writing Exercise {{ id }}?"
+      },
+      "detail": {
+        "title": "Writing Exercise"
+      },
+      "id": "ID",
+      "prompt": "Prompt",
+      "wordLimit": "Word Limit",
+      "maxLength": "Max Length",
+      "sampleAnswer": "Sample Answer",
+      "lessonSkill": "Lesson Skill"
+    }
+  }
+}

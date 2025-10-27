@@ -1,0 +1,30 @@
+{
+  "langleagueApp": {
+    "exerciseResult": {
+      "home": {
+        "title": "Exercise Results",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Thêm mới một Exercise Result",
+        "createOrEditLabel": "Thêm mới hoặc cập nhật Exercise Result",
+        "notFound": "No Exercise Results found"
+      },
+      "created": "Một Exercise Result mới được tạo với định danh {{ param }}",
+      "updated": "Một Exercise Result cập nhật với định danh {{ param }}",
+      "deleted": "Một Exercise Result đã xóa với định danh {{ param }}",
+      "delete": {
+        "question": "Bạn có chắc là muốn xóa Exercise Result {{ id }}?"
+      },
+      "detail": {
+        "title": "Exercise Result"
+      },
+      "id": "ID",
+      "exerciseType": "Exercise Type",
+      "score": "Score",
+      "answer": "Answer",
+      "audioPath": "Audio Path",
+      "submittedAt": "Submitted At",
+      "appUser": "App User",
+      "skill": "Skill"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "langleagueApp": {
+    "streakMilestone": {
+      "home": {
+        "title": "Streak Milestones",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Thêm mới một Streak Milestone",
+        "createOrEditLabel": "Thêm mới hoặc cập nhật Streak Milestone",
+        "notFound": "No Streak Milestones found"
+      },
+      "created": "Một Streak Milestone mới được tạo với định danh {{ param }}",
+      "updated": "Một Streak Milestone cập nhật với định danh {{ param }}",
+      "deleted": "Một Streak Milestone đã xóa với định danh {{ param }}",
+      "delete": {
+        "question": "Bạn có chắc là muốn xóa Streak Milestone {{ id }}?"
+      },
+      "detail": {
+        "title": "Streak Milestone"
+      },
+      "id": "ID",
+      "milestoneDays": "Milestone Days",
+      "rewardName": "Reward Name",
+      "studySession": "Study Session"
+    }
+  }
+}

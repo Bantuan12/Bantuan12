@@ -1,0 +1,8 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+  <body>
+    <h2>🔥 Keep your streak alive, [[${user.firstName}]]!</h2>
+    <p>You're on a <strong>[[${currentStreak}]]-day streak</strong>. Don't break it today!</p>
+    <a th:href="${baseUrl}">Continue Learning →</a>
+  </body>
+</html>

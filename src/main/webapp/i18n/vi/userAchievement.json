@@ -1,0 +1,26 @@
+{
+  "langleagueApp": {
+    "userAchievement": {
+      "home": {
+        "title": "User Achievements",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Thêm mới một User Achievement",
+        "createOrEditLabel": "Thêm mới hoặc cập nhật User Achievement",
+        "notFound": "No User Achievements found"
+      },
+      "created": "Một User Achievement mới được tạo với định danh {{ param }}",
+      "updated": "Một User Achievement cập nhật với định danh {{ param }}",
+      "deleted": "Một User Achievement đã xóa với định danh {{ param }}",
+      "delete": {
+        "question": "Bạn có chắc là muốn xóa User Achievement {{ id }}?"
+      },
+      "detail": {
+        "title": "User Achievement"
+      },
+      "id": "ID",
+      "awardedTo": "Awarded To",
+      "appUser": "App User",
+      "achievement": "Achievement"
+    }
+  }
+}

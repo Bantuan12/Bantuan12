@@ -1,0 +1,31 @@
+{
+  "langleagueApp": {
+    "word": {
+      "home": {
+        "title": "Words",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Thêm mới một Word",
+        "createOrEditLabel": "Thêm mới hoặc cập nhật Word",
+        "notFound": "No Words found"
+      },
+      "created": "Một Word mới được tạo với định danh {{ param }}",
+      "updated": "Một Word cập nhật với định danh {{ param }}",
+      "deleted": "Một Word đã xóa với định danh {{ param }}",
+      "delete": {
+        "question": "Bạn có chắc là muốn xóa Word {{ id }}?"
+      },
+      "detail": {
+        "title": "Word"
+      },
+      "id": "ID",
+      "text": "Text",
+      "meaning": "Meaning",
+      "pronunciation": "Pronunciation",
+      "partOfSpeech": "Part Of Speech",
+      "imageUrl": "Image Url",
+      "wordExample": "Word Example",
+      "userVocabulary": "User Vocabulary",
+      "lessonWord": "Lesson Word"
+    }
+  }
+}

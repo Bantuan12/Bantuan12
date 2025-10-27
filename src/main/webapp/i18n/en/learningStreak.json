@@ -1,0 +1,28 @@
+{
+  "langleagueApp": {
+    "learningStreak": {
+      "home": {
+        "title": "Learning Streaks",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Learning Streak",
+        "createOrEditLabel": "Create or edit a Learning Streak",
+        "notFound": "No Learning Streaks found"
+      },
+      "created": "A new Learning Streak is created with identifier {{ param }}",
+      "updated": "A Learning Streak is updated with identifier {{ param }}",
+      "deleted": "A Learning Streak is deleted with identifier {{ param }}",
+      "delete": {
+        "question": "Are you sure you want to delete Learning Streak {{ id }}?"
+      },
+      "detail": {
+        "title": "Learning Streak"
+      },
+      "id": "ID",
+      "currentStreak": "Current Streak",
+      "longestStreak": "Longest Streak",
+      "lastStudyDate": "Last Study Date",
+      "iconUrl": "Icon Url",
+      "appUser": "App User"
+    }
+  }
+}

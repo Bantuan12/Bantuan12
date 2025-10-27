@@ -1,0 +1,29 @@
+{
+  "langleagueApp": {
+    "userVocabulary": {
+      "home": {
+        "title": "User Vocabularies",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Thêm mới một User Vocabulary",
+        "createOrEditLabel": "Thêm mới hoặc cập nhật User Vocabulary",
+        "notFound": "No User Vocabularies found"
+      },
+      "created": "Một User Vocabulary mới được tạo với định danh {{ param }}",
+      "updated": "Một User Vocabulary cập nhật với định danh {{ param }}",
+      "deleted": "Một User Vocabulary đã xóa với định danh {{ param }}",
+      "delete": {
+        "question": "Bạn có chắc là muốn xóa User Vocabulary {{ id }}?"
+      },
+      "detail": {
+        "title": "User Vocabulary"
+      },
+      "id": "ID",
+      "remembered": "Remembered",
+      "isMemorized": "Is Memorized",
+      "lastReviewed": "Last Reviewed",
+      "appUser": "App User",
+      "lesson": "Lesson",
+      "word": "Word"
+    }
+  }
+}

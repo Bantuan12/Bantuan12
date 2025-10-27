@@ -1,0 +1,26 @@
+{
+  "langleagueApp": {
+    "wordExample": {
+      "home": {
+        "title": "Word Examples",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Thêm mới một Word Example",
+        "createOrEditLabel": "Thêm mới hoặc cập nhật Word Example",
+        "notFound": "No Word Examples found"
+      },
+      "created": "Một Word Example mới được tạo với định danh {{ param }}",
+      "updated": "Một Word Example cập nhật với định danh {{ param }}",
+      "deleted": "Một Word Example đã xóa với định danh {{ param }}",
+      "delete": {
+        "question": "Bạn có chắc là muốn xóa Word Example {{ id }}?"
+      },
+      "detail": {
+        "title": "Word Example"
+      },
+      "id": "ID",
+      "exampleText": "Example Text",
+      "translation": "Translation",
+      "word": "Word"
+    }
+  }
+}

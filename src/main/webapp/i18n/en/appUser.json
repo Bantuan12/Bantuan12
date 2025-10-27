@@ -1,0 +1,33 @@
+{
+  "langleagueApp": {
+    "appUser": {
+      "home": {
+        "title": "App Users",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new App User",
+        "createOrEditLabel": "Create or edit a App User",
+        "notFound": "No App Users found"
+      },
+      "created": "A new App User is created with identifier {{ param }}",
+      "updated": "A App User is updated with identifier {{ param }}",
+      "deleted": "A App User is deleted with identifier {{ param }}",
+      "delete": {
+        "question": "Are you sure you want to delete App User {{ id }}?"
+      },
+      "detail": {
+        "title": "App User"
+      },
+      "id": "ID",
+      "displayName": "Display Name",
+      "avatarUrl": "Avatar Url",
+      "bio": "Bio",
+      "comment": "Comment",
+      "exerciseResult": "Exercise Result",
+      "userProgress": "User Progress",
+      "userVocabulary": "User Vocabulary",
+      "userAchievement": "User Achievement",
+      "learningStreak": "Learning Streak",
+      "studySession": "Study Session"
+    }
+  }
+}

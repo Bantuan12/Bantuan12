@@ -1,0 +1,33 @@
+{
+  "langleagueApp": {
+    "appUser": {
+      "home": {
+        "title": "App Users",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Thêm mới một App User",
+        "createOrEditLabel": "Thêm mới hoặc cập nhật App User",
+        "notFound": "No App Users found"
+      },
+      "created": "Một App User mới được tạo với định danh {{ param }}",
+      "updated": "Một App User cập nhật với định danh {{ param }}",
+      "deleted": "Một App User đã xóa với định danh {{ param }}",
+      "delete": {
+        "question": "Bạn có chắc là muốn xóa App User {{ id }}?"
+      },
+      "detail": {
+        "title": "App User"
+      },
+      "id": "ID",
+      "displayName": "Display Name",
+      "avatarUrl": "Avatar Url",
+      "bio": "Bio",
+      "comment": "Comment",
+      "exerciseResult": "Exercise Result",
+      "userProgress": "User Progress",
+      "userVocabulary": "User Vocabulary",
+      "userAchievement": "User Achievement",
+      "learningStreak": "Learning Streak",
+      "studySession": "Study Session"
+    }
+  }
+}

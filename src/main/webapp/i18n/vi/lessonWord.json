@@ -1,0 +1,25 @@
+{
+  "langleagueApp": {
+    "lessonWord": {
+      "home": {
+        "title": "Lesson Words",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Thêm mới một Lesson Word",
+        "createOrEditLabel": "Thêm mới hoặc cập nhật Lesson Word",
+        "notFound": "No Lesson Words found"
+      },
+      "created": "Một Lesson Word mới được tạo với định danh {{ param }}",
+      "updated": "Một Lesson Word cập nhật với định danh {{ param }}",
+      "deleted": "Một Lesson Word đã xóa với định danh {{ param }}",
+      "delete": {
+        "question": "Bạn có chắc là muốn xóa Lesson Word {{ id }}?"
+      },
+      "detail": {
+        "title": "Lesson Word"
+      },
+      "id": "ID",
+      "lesson": "Lesson",
+      "word": "Word"
+    }
+  }
+}

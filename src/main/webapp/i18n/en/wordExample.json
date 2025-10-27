@@ -1,0 +1,26 @@
+{
+  "langleagueApp": {
+    "wordExample": {
+      "home": {
+        "title": "Word Examples",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Word Example",
+        "createOrEditLabel": "Create or edit a Word Example",
+        "notFound": "No Word Examples found"
+      },
+      "created": "A new Word Example is created with identifier {{ param }}",
+      "updated": "A Word Example is updated with identifier {{ param }}",
+      "deleted": "A Word Example is deleted with identifier {{ param }}",
+      "delete": {
+        "question": "Are you sure you want to delete Word Example {{ id }}?"
+      },
+      "detail": {
+        "title": "Word Example"
+      },
+      "id": "ID",
+      "exampleText": "Example Text",
+      "translation": "Translation",
+      "word": "Word"
+    }
+  }
+}

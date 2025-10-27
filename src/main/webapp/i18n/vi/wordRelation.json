@@ -1,0 +1,25 @@
+{
+  "langleagueApp": {
+    "wordRelation": {
+      "home": {
+        "title": "Word Relations",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Thêm mới một Word Relation",
+        "createOrEditLabel": "Thêm mới hoặc cập nhật Word Relation",
+        "notFound": "No Word Relations found"
+      },
+      "created": "Một Word Relation mới được tạo với định danh {{ param }}",
+      "updated": "Một Word Relation cập nhật với định danh {{ param }}",
+      "deleted": "Một Word Relation đã xóa với định danh {{ param }}",
+      "delete": {
+        "question": "Bạn có chắc là muốn xóa Word Relation {{ id }}?"
+      },
+      "detail": {
+        "title": "Word Relation"
+      },
+      "id": "ID",
+      "relationType": "Relation Type",
+      "description": "Description"
+    }
+  }
+}
